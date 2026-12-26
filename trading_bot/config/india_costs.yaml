@@ -1,0 +1,47 @@
+# ==============================================================================
+# Versioned India Equity Cost & Tax Model Configuration
+# IMPORTANT: Verify all statutory/brokerage rates against Zerodha's current
+# brokerage & charges page (https://zerodha.com/charges/) before live trading.
+# ==============================================================================
+version: "2026-04-01"
+effective_date: "2026-04-01"
+currency: "INR"
+
+brokerage:
+  cnc_delivery_pct: 0.0        # Zerodha equity delivery brokerage: ₹0
+  mis_intraday_pct: 0.03       # 0.03% or ₹20 per executed order, whichever is lower
+  mis_intraday_cap_inr: 20.0
+
+stt:
+  cnc_buy_pct: 0.1             # 0.1% on buy & sell for delivery
+  cnc_sell_pct: 0.1
+  mis_buy_pct: 0.0             # 0.025% on sell side only for intraday
+  mis_sell_pct: 0.025
+
+exchange_txn_charges:
+  NSE_pct: 0.00297             # NSE equity cash transaction charge
+  BSE_pct: 0.00375             # BSE equity cash transaction charge
+
+sebi_charges:
+  turnover_pct: 0.0001         # ₹10 per crore
+
+stamp_duty:
+  cnc_buy_pct: 0.015           # 0.015% on buy side for delivery
+  mis_buy_pct: 0.003           # 0.003% on buy side for intraday
+
+gst:
+  rate_pct: 18.0               # 18% on (brokerage + exchange_txn + sebi_charges)
+
+dp_charges:
+  cnc_sell_per_scrip_inr: 15.34  # CDSL DP charge per scrip per day on delivery sell (incl. GST)
+
+slippage:
+  default_bps: 5.0             # Conservative 5 bps modeled slippage per leg
+
+tax_informational:
+  # Informational only — not tax advice. Consult a qualified CA.
+  stcg_rate_pct: 20.0          # Short-term capital gains (< 12 months holding)
+  ltcg_rate_pct: 12.5          # Long-term capital gains (>= 12 months holding)
+  ltcg_annual_exemption_inr: 125000.0
+  ltcg_holding_days: 365
+  intraday_classification: "SPECULATIVE_BUSINESS_INCOME"

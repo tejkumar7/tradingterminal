@@ -1,0 +1,3002 @@
+[
+  {
+    "instrument_token": 3693569,
+    "tradingsymbol": "GOLDBEES",
+    "name": "NIPPON INDIA GOLD BEES ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2068481,
+    "tradingsymbol": "SILVERBEES",
+    "name": "NIPPON INDIA SILVER ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 895745,
+    "tradingsymbol": "TATASTEEL",
+    "name": "TATA STEEL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 415745,
+    "tradingsymbol": "IOC",
+    "name": "INDIAN OIL CORP",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2730497,
+    "tradingsymbol": "PNB",
+    "name": "PUNJAB NATIONAL BANK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1195009,
+    "tradingsymbol": "BANKBARODA",
+    "name": "BANK OF BARODA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2763265,
+    "tradingsymbol": "CANBK",
+    "name": "CANARA BANK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1207553,
+    "tradingsymbol": "GAIL",
+    "name": "GAIL (INDIA)",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 758529,
+    "tradingsymbol": "SAIL",
+    "name": "STEEL AUTHORITY OF INDIA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 98049,
+    "tradingsymbol": "BEL",
+    "name": "BHARAT ELECTRONICS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 112129,
+    "tradingsymbol": "BHEL",
+    "name": "BHEL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 519425,
+    "tradingsymbol": "IRFC",
+    "name": "INDIAN RAILWAY FIN CORP L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4454401,
+    "tradingsymbol": "NHPC",
+    "name": "NHPC",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4834049,
+    "tradingsymbol": "SJVN",
+    "name": "SJVN",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3834113,
+    "tradingsymbol": "POWERGRID",
+    "name": "POWER GRID CORP.",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2977281,
+    "tradingsymbol": "NTPC",
+    "name": "NTPC",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5215745,
+    "tradingsymbol": "COALINDIA",
+    "name": "COAL INDIA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 633601,
+    "tradingsymbol": "ONGC",
+    "name": "OIL AND NATURAL GAS CORP.",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 424961,
+    "tradingsymbol": "ITC",
+    "name": "ITC",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 969473,
+    "tradingsymbol": "WIPRO",
+    "name": "WIPRO",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 779521,
+    "tradingsymbol": "SBIN",
+    "name": "STATE BANK OF INDIA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 738561,
+    "tradingsymbol": "RELIANCE",
+    "name": "RELIANCE INDUSTRIES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 408065,
+    "tradingsymbol": "INFY",
+    "name": "INFOSYS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2953217,
+    "tradingsymbol": "TCS",
+    "name": "TATA CONSULTANCY SERV LT",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 341249,
+    "tradingsymbol": "HDFCBANK",
+    "name": "HDFC BANK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1270529,
+    "tradingsymbol": "ICICIBANK",
+    "name": "ICICI BANK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1510401,
+    "tradingsymbol": "AXISBANK",
+    "name": "AXIS BANK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2752769,
+    "tradingsymbol": "UNIONBANK",
+    "name": "UNION BANK OF INDIA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2863105,
+    "tradingsymbol": "IDFCFIRSTB",
+    "name": "IDFC FIRST BANK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 261889,
+    "tradingsymbol": "FEDERALBNK",
+    "name": "FEDERAL BANK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 54273,
+    "tradingsymbol": "ASHOKLEY",
+    "name": "ASHOK LEYLAND",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1076225,
+    "tradingsymbol": "MOTHERSON",
+    "name": "SAMVRDHNA MTHRSN INTL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 877057,
+    "tradingsymbol": "TATAPOWER",
+    "name": "TATA POWER CO",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 160769,
+    "tradingsymbol": "CESC",
+    "name": "CESC",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3924993,
+    "tradingsymbol": "NMDC",
+    "name": "NMDC",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 784129,
+    "tradingsymbol": "VEDL",
+    "name": "VEDANTA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 364545,
+    "tradingsymbol": "HINDZINC",
+    "name": "HINDUSTAN ZINC",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1629185,
+    "tradingsymbol": "NATIONALUM",
+    "name": "NATIONAL ALUMINIUM CO - NALCO",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1304833,
+    "tradingsymbol": "ETERNAL",
+    "name": "ETERNAL - ZOMATO",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3076609,
+    "tradingsymbol": "SUZLON",
+    "name": "SUZLON ENERGY",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3050241,
+    "tradingsymbol": "YESBANK",
+    "name": "YES BANK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3677697,
+    "tradingsymbol": "IDEA",
+    "name": "VODAFONE IDEA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4644609,
+    "tradingsymbol": "JIOFIN",
+    "name": "JIO FIN SERVICES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3484417,
+    "tradingsymbol": "IRCTC",
+    "name": "INDIAN RAIL TOUR CORP",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2445313,
+    "tradingsymbol": "RVNL",
+    "name": "RAIL VIKAS NIGAM",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5331201,
+    "tradingsymbol": "HUDCO",
+    "name": "HSG & URBAN DEV CORPN",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 8042241,
+    "tradingsymbol": "NBCC",
+    "name": "NBCC (INDIA)",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5186817,
+    "tradingsymbol": "IREDA",
+    "name": "INDIAN RENEWABLE ENERGY",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3660545,
+    "tradingsymbol": "PFC",
+    "name": "POWER FIN CORP",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3930881,
+    "tradingsymbol": "RECLTD",
+    "name": "REC",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4451329,
+    "tradingsymbol": "ADANIPOWER",
+    "name": "ADANI POWER",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 884737,
+    "tradingsymbol": "TMPV",
+    "name": "TATA MOTORS PASS VEH",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3001089,
+    "tradingsymbol": "JSWSTEEL",
+    "name": "JSW STEEL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 348929,
+    "tradingsymbol": "HINDALCO",
+    "name": "HINDALCO  INDUSTRIES ",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 134657,
+    "tradingsymbol": "BPCL",
+    "name": "BHARAT PETROLEUM CORP  LT",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 975873,
+    "tradingsymbol": "ZEEL",
+    "name": "ZEE ENTERTAINMENT ENT",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 579329,
+    "tradingsymbol": "BANDHANBNK",
+    "name": "BANDHAN BANK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4708097,
+    "tradingsymbol": "RBLBANK",
+    "name": "RBL BANK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3898369,
+    "tradingsymbol": "UJJIVANSFB",
+    "name": "UJJIVAN SMALL FINANC BANK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 233729,
+    "tradingsymbol": "EQUITASBNK",
+    "name": "EQUITAS SMALL FIN BNK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 173057,
+    "tradingsymbol": "EXIDEIND",
+    "name": "EXIDE INDUSTRIES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 584449,
+    "tradingsymbol": "MRPL",
+    "name": "MRPL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 524545,
+    "tradingsymbol": "CHENNPETRO",
+    "name": "CHENNAI PETROLEUM CORP LT",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1256193,
+    "tradingsymbol": "ENGINERSIN",
+    "name": "ENGINEERS INDIA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2479361,
+    "tradingsymbol": "TRIDENT",
+    "name": "TRIDENT",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2880769,
+    "tradingsymbol": "WELSPUNLIV",
+    "name": "WELSPUN LIVING",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3078657,
+    "tradingsymbol": "RENUKA",
+    "name": "SHREE RENUKA SUGARS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2493697,
+    "tradingsymbol": "PARADEEP",
+    "name": "PARADEEP PHOSPHATES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 258049,
+    "tradingsymbol": "FACT",
+    "name": "FACT",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 733697,
+    "tradingsymbol": "RCF",
+    "name": "RASHTRIYA CHEMICALS & FER",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 319233,
+    "tradingsymbol": "GSFC",
+    "name": "GUJ STATE FERT & CHEM",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 428801,
+    "tradingsymbol": "ITI",
+    "name": "ITI",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 587265,
+    "tradingsymbol": "MTNL",
+    "name": "MAHANAGAR TELEPHONE NIGAM",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2707457,
+    "tradingsymbol": "NIFTYBEES",
+    "name": "NIPPON INDIA ETF NIFTY 50 BEES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2928385,
+    "tradingsymbol": "BANKBEES",
+    "name": "NIPPON INDIA NIFTY BANK BEES ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2800385,
+    "tradingsymbol": "JUNIORBEES",
+    "name": "NIPPON INDIA NIFTY NEXT 50 JUNIOR BEES ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4885505,
+    "tradingsymbol": "ITBEES",
+    "name": "NIPPON INDIA ETF NIFTY IT",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3848193,
+    "tradingsymbol": "PSUBNKBEES",
+    "name": "NIPPON INDIA NIFTY PSU BANK BEES ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 595969,
+    "tradingsymbol": "CPSEETF",
+    "name": "CPSE ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 7455745,
+    "tradingsymbol": "PCJEWELLER",
+    "name": "PC JEWELLER",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5478657,
+    "tradingsymbol": "TATAGOLD",
+    "name": "TATA GOLD ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 891137,
+    "tradingsymbol": "THOMASCOOK",
+    "name": "THOMAS COOK (INDIA)",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5485569,
+    "tradingsymbol": "TATSILV",
+    "name": "TATA SILVER ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 7547393,
+    "tradingsymbol": "MCLOUD",
+    "name": "MAGELLANIC CLOUD",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5177345,
+    "tradingsymbol": "JWL",
+    "name": "JUPITER WAGONS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4365569,
+    "tradingsymbol": "HMAAGRO",
+    "name": "HMA AGRO INDUSTRIES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 7707649,
+    "tradingsymbol": "ABFRL",
+    "name": "ADITYA BIRLA FASHION & RT",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6599681,
+    "tradingsymbol": "APLAPOLLO",
+    "name": "APL APOLLO TUBES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 316161,
+    "tradingsymbol": "GREAVESCOT",
+    "name": "GREAVES COTTON",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3931137,
+    "tradingsymbol": "GOLDADD",
+    "name": "DSPAMC - DSPGOLD",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3348993,
+    "tradingsymbol": "SILVER1",
+    "name": "KOTAK SILVER ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 7750145,
+    "tradingsymbol": "SILVERCASE",
+    "name": "ZERODHA SILVER ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3069953,
+    "tradingsymbol": "SYNCOMF",
+    "name": "SYNCOM FORMU (I)",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5037825,
+    "tradingsymbol": "GOLDIETF",
+    "name": "ICICI PRUDENTIAL GOLD ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5862657,
+    "tradingsymbol": "GOLDCASE",
+    "name": "ZERODHA GOLD ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3803649,
+    "tradingsymbol": "GOLD1",
+    "name": "KOTAK GOLD ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2754817,
+    "tradingsymbol": "SILVERADD",
+    "name": "DSPAMC - DSPSILVETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5568001,
+    "tradingsymbol": "LIQUIDCASE",
+    "name": "ZERODHA NIFTY 1D RATE LIQUID ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3635969,
+    "tradingsymbol": "HUBTOWN",
+    "name": "HUBTOWN",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2962177,
+    "tradingsymbol": "PPLPHARMA",
+    "name": "PIRAMAL PHARMA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3011329,
+    "tradingsymbol": "JPPOWER",
+    "name": "JAIPRAKASH POWER VEN.",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 193960449,
+    "tradingsymbol": "FISCHER",
+    "name": "FISCHER MEDICAL VENTURE L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3518721,
+    "tradingsymbol": "GTLINFRA",
+    "name": "GTL INFRA.LTD",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6925313,
+    "tradingsymbol": "SAGILITY",
+    "name": "SAGILITY",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194510337,
+    "tradingsymbol": "GROWW",
+    "name": "BILLIONBRAINS GARAGE VN L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194618625,
+    "tradingsymbol": "MEESHO",
+    "name": "MEESHO",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 196179201,
+    "tradingsymbol": "MONEYVIEW",
+    "name": "MONEYVIEW",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6342913,
+    "tradingsymbol": "OLAELEC",
+    "name": "OLA ELECTRIC MOBILITY",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2912513,
+    "tradingsymbol": "MAHABANK",
+    "name": "BANK OF MAHARASHTRA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2033153,
+    "tradingsymbol": "SILVERIETF",
+    "name": "ICICI PRUDENTIAL SILVER ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3780097,
+    "tradingsymbol": "V2RETAIL",
+    "name": "V2 RETAIL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4421633,
+    "tradingsymbol": "SBIGOLD",
+    "name": "SBI GOLD ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5321729,
+    "tradingsymbol": "MOTISONS",
+    "name": "MOTISONS JEWELLERS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6928897,
+    "tradingsymbol": "SWIGGY",
+    "name": "SWIGGY",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 197633,
+    "tradingsymbol": "DABUR",
+    "name": "DABUR INDIA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1522689,
+    "tradingsymbol": "SOUTHBANK",
+    "name": "THE SOUTH INDIAN BANK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6053633,
+    "tradingsymbol": "FILATFASH",
+    "name": "FILATEX FASHIONS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2010113,
+    "tradingsymbol": "INOXWIND",
+    "name": "INOX WIND",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3120129,
+    "tradingsymbol": "INOXGREEN",
+    "name": "INOX GREEN ENERGY SER",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 193949185,
+    "tradingsymbol": "ARIS",
+    "name": "ARISINFRA SOLUTIONS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 492033,
+    "tradingsymbol": "KOTAKBANK",
+    "name": "KOTAK MAHINDRA BANK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2661633,
+    "tradingsymbol": "JISLJALEQS",
+    "name": "JAIN IRRIGATION SYSTEMS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6386689,
+    "tradingsymbol": "LTF",
+    "name": "L&T FINANCE",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 352001,
+    "tradingsymbol": "HCC",
+    "name": "HINDUSTAN CONSTRUCTION CO",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4579329,
+    "tradingsymbol": "GATECH",
+    "name": "GACM TECHNOLOGIES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4801281,
+    "tradingsymbol": "KALAMANDIR",
+    "name": "SAI SILKS (KALAMANDIR) L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4749569,
+    "tradingsymbol": "JLHL",
+    "name": "JUPITER LIFE LINE HOSP L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 714753,
+    "tradingsymbol": "EASEMYTRIP",
+    "name": "EASY TRIP PLANNERS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3463169,
+    "tradingsymbol": "GMRAIRPORT",
+    "name": "GMR AIRPORTS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4593921,
+    "tradingsymbol": "COHANCE",
+    "name": "COHANCE LIFESCIENCES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 491265,
+    "tradingsymbol": "KOPRAN",
+    "name": "KOPRAN",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3906305,
+    "tradingsymbol": "RPOWER",
+    "name": "RELIANCE POWER",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6623233,
+    "tradingsymbol": "GROWWGOLD",
+    "name": "GROWW GOLD ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 192132609,
+    "tradingsymbol": "VEDPOWER",
+    "name": "VEDANTA POWER",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 195241729,
+    "tradingsymbol": "ELITECON",
+    "name": "ELITECON INTERNATIONAL L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6590465,
+    "tradingsymbol": "METAL",
+    "name": "MIRAE ASSET NIFTY METAL ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6399745,
+    "tradingsymbol": "IBULLSLTD",
+    "name": "INDIABULLS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2426881,
+    "tradingsymbol": "LICI",
+    "name": "LIFE INSURA CORP OF INDIA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6237697,
+    "tradingsymbol": "SBISILVER",
+    "name": "SBI SILVER ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1703937,
+    "tradingsymbol": "POLICYBZR",
+    "name": "PB FINTECH",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194489089,
+    "tradingsymbol": "PWL",
+    "name": "PHYSICSWALLAH",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 887297,
+    "tradingsymbol": "TFCILTD",
+    "name": "TOURISM FINANCE CORP. OF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194325505,
+    "tradingsymbol": "URBANCO",
+    "name": "URBAN COMPANY",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1586689,
+    "tradingsymbol": "FCL",
+    "name": "FINEOTEX CHEMICAL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4485121,
+    "tradingsymbol": "RTNPOWER",
+    "name": "RATTANINDIA POWER",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 81153,
+    "tradingsymbol": "BAJFINANCE",
+    "name": "BAJAJ FINANCE",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5003009,
+    "tradingsymbol": "HDFCGOLD",
+    "name": "HDFC GOLD ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2200577,
+    "tradingsymbol": "MSUMI",
+    "name": "MOTHERSON SUMI WRNG IND L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3812865,
+    "tradingsymbol": "CENTRALBK",
+    "name": "CENTRAL BANK OF INDIA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 381697,
+    "tradingsymbol": "IFCI",
+    "name": "IFCI",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 7488257,
+    "tradingsymbol": "ITCHOTELS",
+    "name": "ITC HOTELS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1738753,
+    "tradingsymbol": "SBC",
+    "name": "SBC EXPORTS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 195248641,
+    "tradingsymbol": "GNRL",
+    "name": "GUJARAT NATURAL RES L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6364417,
+    "tradingsymbol": "METALIETF",
+    "name": "ICICI PRUDENTIAL NIFTY METAL ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 193747713,
+    "tradingsymbol": "GROWWSLVR",
+    "name": "GROWW SILVER ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1214721,
+    "tradingsymbol": "BANKINDIA",
+    "name": "BANK OF INDIA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5441025,
+    "tradingsymbol": "LOWVOLIETF",
+    "name": "ICICI PRUDENTIAL NIFTY 100 LOW VOLATILITY 30 ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194504193,
+    "tradingsymbol": "TMCV",
+    "name": "TATA MOTORS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 78849,
+    "tradingsymbol": "BAJAJHIND",
+    "name": "BAJAJ HINDUSTHAN SUGAR LT",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 192044545,
+    "tradingsymbol": "VAML",
+    "name": "VEDANTA ALUMINIUM METAL L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 119553,
+    "tradingsymbol": "HDFCLIFE",
+    "name": "HDFC LIFE INS CO",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5204225,
+    "tradingsymbol": "CGCL",
+    "name": "CAPRI GLOBAL CAPITAL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194293249,
+    "tradingsymbol": "STLNETWORK",
+    "name": "STL NETWORKS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 756481,
+    "tradingsymbol": "KALYANKJIL",
+    "name": "KALYAN JEWELLERS IND",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 192074241,
+    "tradingsymbol": "VISL",
+    "name": "VEDANTA IRON AND STEEL L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2784257,
+    "tradingsymbol": "HDFCSILVER",
+    "name": "HDFC SILVER ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 290305,
+    "tradingsymbol": "APOLLO",
+    "name": "APOLLO MICRO SYSTEMS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 195680769,
+    "tradingsymbol": "EBANK10",
+    "name": "EDELAMC - EBANK10",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 196308481,
+    "tradingsymbol": "JPL",
+    "name": "JIO PLATFORMS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2393089,
+    "tradingsymbol": "IOB",
+    "name": "INDIAN OVERSEAS BANK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194802177,
+    "tradingsymbol": "KWIL",
+    "name": "KWALITY WALL'S (INDIA) L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 195243521,
+    "tradingsymbol": "EMPOWER",
+    "name": "EMPOWER INDIA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4879617,
+    "tradingsymbol": "MANAPPURAM",
+    "name": "MANAPPURAM FINANCE",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3927553,
+    "tradingsymbol": "SHALPAINTS",
+    "name": "SHALIM PAINTS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2714625,
+    "tradingsymbol": "BHARTIARTL",
+    "name": "BHARTI AIRTEL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 192094209,
+    "tradingsymbol": "VOGL",
+    "name": "VEDANTA OIL AND GAS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1375489,
+    "tradingsymbol": "DEVYANI",
+    "name": "DEVYANI INTERNATIONAL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6519809,
+    "tradingsymbol": "PAISALO",
+    "name": "PAISALO DIGITAL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1102337,
+    "tradingsymbol": "SHRIRAMFIN",
+    "name": "SHRIRAM FINANCE",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4741121,
+    "tradingsymbol": "CUPID",
+    "name": "CUPID",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 461313,
+    "tradingsymbol": "JYOTISTRUC",
+    "name": "JYOTI STRUCTURES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 82945,
+    "tradingsymbol": "ANGELONE",
+    "name": "ANGEL ONE",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 470529,
+    "tradingsymbol": "KARURVYSYA",
+    "name": "KARUR VYSYA BANK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194090241,
+    "tradingsymbol": "GROWWPOWER",
+    "name": "GROWW BSE POWER ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4592385,
+    "tradingsymbol": "HINDCOPPER",
+    "name": "HINDUSTAN COPPER",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5744641,
+    "tradingsymbol": "BANKBETA",
+    "name": "UTI NIFTY BANK ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1273089,
+    "tradingsymbol": "PHARMABEES",
+    "name": "NIPPON INDIA NIFTY PHARMA ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5728513,
+    "tradingsymbol": "MAXHEALTH",
+    "name": "MAX HEALTHCARE INS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 247553,
+    "tradingsymbol": "SUBEXLTD",
+    "name": "SUBEX",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2292225,
+    "tradingsymbol": "TTML",
+    "name": "TATA TELESERV(MAHARASTRA)",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1358337,
+    "tradingsymbol": "FMCGIETF",
+    "name": "ICICI PRUDENTIAL NIFTY FMCG ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4802561,
+    "tradingsymbol": "YATRA",
+    "name": "YATRA ONLINE",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5587969,
+    "tradingsymbol": "TEXRAIL",
+    "name": "TEXMACO RAIL & ENG.",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1675521,
+    "tradingsymbol": "NYKAA",
+    "name": "FSN E COMMERCE VENTURES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3023105,
+    "tradingsymbol": "IIFL",
+    "name": "IIFL FINANCE",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3870465,
+    "tradingsymbol": "EDELWEISS",
+    "name": "EDELWEISS FIN SERV",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 195912193,
+    "tradingsymbol": "SHIPROCKET",
+    "name": "SHIPROCKET",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3764993,
+    "tradingsymbol": "TIMETECHNO",
+    "name": "TIME TECHNOPLAST",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3920129,
+    "tradingsymbol": "IRB",
+    "name": "IRB INFRA DEV",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 356865,
+    "tradingsymbol": "HINDUNILVR",
+    "name": "HINDUSTAN UNILEVER",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194513921,
+    "tradingsymbol": "PINELABS",
+    "name": "PINE LABS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3887105,
+    "tradingsymbol": "BRIGADE",
+    "name": "BRIGADE ENTER.",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4268801,
+    "tradingsymbol": "BAJAJFINSV",
+    "name": "BAJAJ FINSERV",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194458881,
+    "tradingsymbol": "LENSKART",
+    "name": "LENSKART SOLUTIONS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4359425,
+    "tradingsymbol": "PATANJALI",
+    "name": "PATANJALI FOODS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6445569,
+    "tradingsymbol": "TDPOWERSYS",
+    "name": "TD POWER SYSTEMS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1459457,
+    "tradingsymbol": "CUB",
+    "name": "CITY UNION BANK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 195721473,
+    "tradingsymbol": "SHUKRAMED",
+    "name": "SHUKRA MEDTECH",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 734209,
+    "tradingsymbol": "HITECH",
+    "name": "HI-TECH PIPES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4843777,
+    "tradingsymbol": "VBL",
+    "name": "VARUN BEVERAGES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4524801,
+    "tradingsymbol": "ALOKINDS",
+    "name": "ALOK INDUSTRIES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3918849,
+    "tradingsymbol": "SEPC",
+    "name": "SEPC",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 56321,
+    "tradingsymbol": "IEX",
+    "name": "INDIAN ENERGY EXC",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5468673,
+    "tradingsymbol": "SALASAR",
+    "name": "SALASAR TECHNO ENGG.",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 593921,
+    "tradingsymbol": "SMCGLOBAL",
+    "name": "SMC GLOBAL SECURITIES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3657217,
+    "tradingsymbol": "GOLDETF",
+    "name": "MIRAE ASSET GOLD ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4437249,
+    "tradingsymbol": "MHRIL",
+    "name": "MAHINDRA HOLIDAYS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2873089,
+    "tradingsymbol": "UCOBANK",
+    "name": "UCO BANK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 7160065,
+    "tradingsymbol": "VMM",
+    "name": "VISHAL MEGA MART",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 912129,
+    "tradingsymbol": "ADANIGREEN",
+    "name": "ADANI GREEN ENERGY",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 193818113,
+    "tradingsymbol": "BELRISE",
+    "name": "BELRISE INDUSTRIES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3861249,
+    "tradingsymbol": "ADANIPORTS",
+    "name": "ADANI PORT & SEZ",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1360129,
+    "tradingsymbol": "UGROCAP",
+    "name": "UGRO CAPITAL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2048769,
+    "tradingsymbol": "SILVER",
+    "name": "ADITYA BIRLA SUN LIFE SILVER ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194036481,
+    "tradingsymbol": "PASHUPATI",
+    "name": "PASHUPATI COTSPIN",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4443649,
+    "tradingsymbol": "UTKARSHBNK",
+    "name": "UTKARSH SMALL FIN BANK L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 359937,
+    "tradingsymbol": "HINDPETRO",
+    "name": "HINDUSTAN PETROLEUM CORPORATION  - HPCL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 387073,
+    "tradingsymbol": "INDHOTEL",
+    "name": "THE INDIAN HOTELS CO.",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5579265,
+    "tradingsymbol": "DAVANGERE",
+    "name": "DAVANGERE SUGAR COMPANY L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2914817,
+    "tradingsymbol": "PVTBANIETF",
+    "name": "ICICI PRUDENTIAL NIFTY PRIVATE BANK ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4869121,
+    "tradingsymbol": "JSWINFRA",
+    "name": "JSW INFRASTRUCTURE",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6257921,
+    "tradingsymbol": "AGIIL",
+    "name": "AGI INFRA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 667137,
+    "tradingsymbol": "LEMONTREE",
+    "name": "LEMON TREE HOTELS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5436929,
+    "tradingsymbol": "AUBANK",
+    "name": "AU SMALL FINANCE BANK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 195847681,
+    "tradingsymbol": "AVANCE",
+    "name": "AVANCE TECHNOLOGIES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3454977,
+    "tradingsymbol": "PFOCUS",
+    "name": "PRIME FOCUS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2955009,
+    "tradingsymbol": "COFORGE",
+    "name": "COFORGE",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3197185,
+    "tradingsymbol": "SWSOLAR",
+    "name": "STRLNG & WIL REN ENE",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4557057,
+    "tradingsymbol": "LLOYDSENGG",
+    "name": "LLOYDS ENGG WORK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194914817,
+    "tradingsymbol": "MARSONS",
+    "name": "MARSONS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2261249,
+    "tradingsymbol": "BCG",
+    "name": "BRIGHTCOM GROUP",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4747009,
+    "tradingsymbol": "DIACABS",
+    "name": "DIAMOND POWER INFRA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2585345,
+    "tradingsymbol": "GODREJCP",
+    "name": "GODREJ CONSUMER PRODUCTS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194561,
+    "tradingsymbol": "CGPOWER",
+    "name": "CG POWER AND IND SOL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2817537,
+    "tradingsymbol": "LIQUIDBEES",
+    "name": "NIPPON INDIA NIFTY 1D RATE LIQUID BEES ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4574465,
+    "tradingsymbol": "JSWENERGY",
+    "name": "JSW ENERGY",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194227201,
+    "tradingsymbol": "ARFIN",
+    "name": "ARFIN INDIA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2907905,
+    "tradingsymbol": "DHANBANK",
+    "name": "DHANLAXMI BANK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3771393,
+    "tradingsymbol": "DLF",
+    "name": "DLF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194936065,
+    "tradingsymbol": "SHADOWFAX",
+    "name": "SHADOWFAX TECHNOLOGIES L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1705729,
+    "tradingsymbol": "SIGACHI",
+    "name": "SIGACHI INDUSTRIES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 878593,
+    "tradingsymbol": "TATACONSUM",
+    "name": "TATA CONSUMER PRODUCT",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194419969,
+    "tradingsymbol": "VIKRAMSOLR",
+    "name": "VIKRAM SOLAR",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3170305,
+    "tradingsymbol": "ZIMLAB",
+    "name": "ZIM LABORATORIES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 195909633,
+    "tradingsymbol": "MILKYMIST",
+    "name": "MILKY MIST DAIRY FOOD L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5256193,
+    "tradingsymbol": "GOLDAXIS",
+    "name": "AXIS GOLD ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4716289,
+    "tradingsymbol": "RATNAVEER",
+    "name": "RATNAVEER PRECISION ENG L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3461633,
+    "tradingsymbol": "NECCLTD",
+    "name": "NORTH EAST CARRY CORP",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 764673,
+    "tradingsymbol": "NAZARA",
+    "name": "NAZARA TECHNOLOGIES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2994945,
+    "tradingsymbol": "PATELENG",
+    "name": "PATEL ENGINEERING",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 196327681,
+    "tradingsymbol": "BLSPOLY",
+    "name": "BLS POLYMERS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3392257,
+    "tradingsymbol": "SAKUMA",
+    "name": "SAKUMA EXPORTS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 7712001,
+    "tradingsymbol": "SAMMAANCAP",
+    "name": "SAMMAAN CAPITAL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 7458561,
+    "tradingsymbol": "INDUSTOWER",
+    "name": "INDUS TOWERS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 193988353,
+    "tradingsymbol": "SAMBHV",
+    "name": "SAMBHV STEEL TUBES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 196299009,
+    "tradingsymbol": "ZETWERK",
+    "name": "ZETWERK MANUFACTURING B L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 195528705,
+    "tradingsymbol": "AGL",
+    "name": "ALLCARGO GLOBAL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 196139777,
+    "tradingsymbol": "HEROMOTORS",
+    "name": "HERO MOTORS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4923905,
+    "tradingsymbol": "LAURUSLABS",
+    "name": "LAURUS LABS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 548353,
+    "tradingsymbol": "MFSL",
+    "name": "MAX FINANCIAL SERV",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194319873,
+    "tradingsymbol": "RHETAN",
+    "name": "RHETAN TMT",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6280193,
+    "tradingsymbol": "FILATEX",
+    "name": "FILATEX INDIA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2544385,
+    "tradingsymbol": "ONEPOINT",
+    "name": "ONE POINT ONE SOL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6161153,
+    "tradingsymbol": "IXIGO",
+    "name": "LE TRAVENUES TECHNOLOGY L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 193957121,
+    "tradingsymbol": "ATHERENERG",
+    "name": "ATHER ENERGY",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 377857,
+    "tradingsymbol": "IDBI",
+    "name": "IDBI BANK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 177665,
+    "tradingsymbol": "CIPLA",
+    "name": "CIPLA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194426113,
+    "tradingsymbol": "CANHLIFE",
+    "name": "CANARA HSBC LIFE INS CO L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 320001,
+    "tradingsymbol": "CASTROLIND",
+    "name": "CASTROL INDIA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5462785,
+    "tradingsymbol": "STEELXIND",
+    "name": "STEEL EXCHANGE INDIA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1716481,
+    "tradingsymbol": "PAYTM",
+    "name": "ONE 97 COMMUNICATIONS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3346433,
+    "tradingsymbol": "IIFLCAPS",
+    "name": "IIFL CAPITAL SERVICES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2709761,
+    "tradingsymbol": "MOM30IETF",
+    "name": "ICICI PRUDENTIAL NIFTY 200 MOMENTUM 30 ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3649281,
+    "tradingsymbol": "REDINGTON",
+    "name": "REDINGTON",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4774913,
+    "tradingsymbol": "ICICILIFE",
+    "name": "ICICI LIFE INSURANCE",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4376065,
+    "tradingsymbol": "CROMPTON",
+    "name": "CROMPT GREA CON ELEC",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 342017,
+    "tradingsymbol": "HEGAM",
+    "name": "HEG ADVANCED MATERIAL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4531201,
+    "tradingsymbol": "LTGILTBEES",
+    "name": "NIPPON INDIA NIFTY 8-13 YR G-SEC LONG TERM GILT ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 7461377,
+    "tradingsymbol": "NAVKARURB",
+    "name": "NAVKAR URBANSTRUCTURE",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 195932417,
+    "tradingsymbol": "LALITHAA",
+    "name": "LALITHAA JEWELLERY MART L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6469121,
+    "tradingsymbol": "BAJAJHFL",
+    "name": "BAJAJ HOUSING FINANCE",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 196390401,
+    "tradingsymbol": "IVZSILVER",
+    "name": "RELIGARAMC - IVZSILVER",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4430593,
+    "tradingsymbol": "AJMERA",
+    "name": "AJMERA REALTY & INF I",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1276417,
+    "tradingsymbol": "IRCON",
+    "name": "IRCON INTERNATIONAL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2615553,
+    "tradingsymbol": "ADANIENSOL",
+    "name": "ADANI ENERGY SOLUTION",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5533185,
+    "tradingsymbol": "ABCAPITAL",
+    "name": "ADITYA BIRLA CAPITAL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2209793,
+    "tradingsymbol": "LOWVOL1",
+    "name": "KOTAK NIFTY 100 LOW VOLATILITY 30 ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 225537,
+    "tradingsymbol": "DRREDDY",
+    "name": "DR. REDDY S LABORATORIES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5013761,
+    "tradingsymbol": "BSE",
+    "name": "BSE",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194381313,
+    "tradingsymbol": "NIFTYCASE",
+    "name": "ZERODHA NIFTY 50 ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3612417,
+    "tradingsymbol": "NETWORK18",
+    "name": "NETWORK18 MEDIA & INV",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194609409,
+    "tradingsymbol": "AONESILVER",
+    "name": "AONEAMC - AONESILVER",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2911489,
+    "tradingsymbol": "BIOCON",
+    "name": "BIOCON",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 195706881,
+    "tradingsymbol": "ARDEE",
+    "name": "ARDEE INDUSTRIES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3927809,
+    "tradingsymbol": "SADHNANIQ",
+    "name": "SADHANA NITROCHEM",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 195974145,
+    "tradingsymbol": "LUMINO",
+    "name": "LUMINO INDUSTRIES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194712065,
+    "tradingsymbol": "BUILDPRO",
+    "name": "SHANKARA BUILDPRO",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3661825,
+    "tradingsymbol": "FSL",
+    "name": "FIRSTSOURCE SOLU.",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 196112641,
+    "tradingsymbol": "STEAMHOUSE",
+    "name": "STEAMHOUSE INDIA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 857857,
+    "tradingsymbol": "SUNPHARMA",
+    "name": "SUN PHARMACEUTICAL IND L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 7982337,
+    "tradingsymbol": "MCX",
+    "name": "MULTI COMMODITY EXCHANGE",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3851265,
+    "tradingsymbol": "DELTACORP",
+    "name": "DELTA CORP",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194745857,
+    "tradingsymbol": "BHARATCOAL",
+    "name": "BHARAT COKING COAL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1041153,
+    "tradingsymbol": "MARICO",
+    "name": "MARICO",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3039233,
+    "tradingsymbol": "GRANULES",
+    "name": "GRANULES INDIA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2153729,
+    "tradingsymbol": "MIDCAPETF",
+    "name": "MIRAE ASSET NIFTY MIDCAP 150 ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3456257,
+    "tradingsymbol": "ALLCARGO",
+    "name": "ALLCARGO LOGISTICS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 920065,
+    "tradingsymbol": "UNITECH",
+    "name": "UNITECH",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2542337,
+    "tradingsymbol": "VIKASLIFE",
+    "name": "VIKAS LIFECARE",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194619905,
+    "tradingsymbol": "AEQUS",
+    "name": "AEQUS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194371841,
+    "tradingsymbol": "TATACAP",
+    "name": "TATA CAPITAL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1850625,
+    "tradingsymbol": "HCLTECH",
+    "name": "HCL TECHNOLOGIES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6401,
+    "tradingsymbol": "ADANIENT",
+    "name": "ADANI ENTERPRISES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1865473,
+    "tradingsymbol": "JTLIND",
+    "name": "JTL INDUSTRIES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3926273,
+    "tradingsymbol": "RAIN",
+    "name": "RAIN INDUSTRIES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 195931137,
+    "tradingsymbol": "HORIZONIND",
+    "name": "HORIZON INDUSTRIAL PRKS L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4636161,
+    "tradingsymbol": "VASCONEQ",
+    "name": "VASCON ENGINEERS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 511233,
+    "tradingsymbol": "LICHSGFIN",
+    "name": "LIC HOUSING FINANCE",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194490369,
+    "tradingsymbol": "EMMVEE",
+    "name": "EMMVEE PHOTOVOLTAIC PWR L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1131777,
+    "tradingsymbol": "CREDITACC",
+    "name": "CREDITACCESS GRAMEEN",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 195633921,
+    "tradingsymbol": "PVTBANK",
+    "name": "KOTAKMAMC - PVTBANK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2919169,
+    "tradingsymbol": "POONAWALLA",
+    "name": "POONAWALLA FINCORP",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3513601,
+    "tradingsymbol": "DCBBANK",
+    "name": "DCB BANK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2287873,
+    "tradingsymbol": "E2E",
+    "name": "E2E NETWORKS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3663105,
+    "tradingsymbol": "INDIANB",
+    "name": "INDIAN BANK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2457345,
+    "tradingsymbol": "DELHIVERY",
+    "name": "DELHIVERY",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 175361,
+    "tradingsymbol": "CHOLAFIN",
+    "name": "CHOLAMANDALAM IN & FIN CO",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5376257,
+    "tradingsymbol": "PSB",
+    "name": "PUNJAB & SIND BANK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2889473,
+    "tradingsymbol": "UPL",
+    "name": "UPL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1391361,
+    "tradingsymbol": "APTUS",
+    "name": "APTUS VALUE HSG FIN I",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5027841,
+    "tradingsymbol": "ALPHAETF",
+    "name": "MIRAE ASSET NIFTY 200 ALPHA 30 ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194295809,
+    "tradingsymbol": "AHCL",
+    "name": "ANLON HEALTHCARE",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 196164609,
+    "tradingsymbol": "GSPLTRANS",
+    "name": "GSPL TRANSMISSION",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6352385,
+    "tradingsymbol": "FIRSTCRY",
+    "name": "BRAINBEES SOLUTIONS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1346049,
+    "tradingsymbol": "INDUSINDBK",
+    "name": "INDUSIND BANK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 824321,
+    "tradingsymbol": "LODHA",
+    "name": "LODHA DEVELOPERS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194275585,
+    "tradingsymbol": "SGMART",
+    "name": "SG MART",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1199105,
+    "tradingsymbol": "SONACOMS",
+    "name": "SONA BLW PRECISION FRGS L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2636801,
+    "tradingsymbol": "RAMASTEEL",
+    "name": "RAMA STEEL TUBES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2534913,
+    "tradingsymbol": "AXITA",
+    "name": "AXITA COTTON",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2905857,
+    "tradingsymbol": "PETRONET",
+    "name": "PETRONET LNG",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 389377,
+    "tradingsymbol": "INDIAGLYCO",
+    "name": "INDIA GLYCOLS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4914177,
+    "tradingsymbol": "TI",
+    "name": "TILAKNAGAR INDUSTRIES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3095553,
+    "tradingsymbol": "KAYNES",
+    "name": "KAYNES TECHNOLOGY IND",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 502785,
+    "tradingsymbol": "TRENT",
+    "name": "TRENT",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 195962881,
+    "tradingsymbol": "SKYWAYS",
+    "name": "SKYWAYS AIR SERVICES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5058817,
+    "tradingsymbol": "ADFFOODS",
+    "name": "ADF FOODS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 41729,
+    "tradingsymbol": "APOLLOTYRE",
+    "name": "APOLLO TYRES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5319169,
+    "tradingsymbol": "JAMNAAUTO",
+    "name": "JAMNA AUTO IND",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3945985,
+    "tradingsymbol": "TITAGARH",
+    "name": "TITAGARH RAIL SYSTEMS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1790465,
+    "tradingsymbol": "BSOFT",
+    "name": "BIRLASOFT",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5582849,
+    "tradingsymbol": "SBILIFE",
+    "name": "SBI LIFE INSURANCE CO",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5506049,
+    "tradingsymbol": "COCHINSHIP",
+    "name": "COCHIN SHIPYARD",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3676417,
+    "tradingsymbol": "APOLLOPIPE",
+    "name": "APOLLO PIPES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3630081,
+    "tradingsymbol": "NSLNISP",
+    "name": "NMDC STEEL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 87553,
+    "tradingsymbol": "CAMS",
+    "name": "COMPUTER AGE MNGT SER",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3720961,
+    "tradingsymbol": "GOLDBETA",
+    "name": "UTI GOLD ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194279425,
+    "tradingsymbol": "AONEGOLD",
+    "name": "ANGEL ONE GOLD ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 325121,
+    "tradingsymbol": "AMBUJACEM",
+    "name": "AMBUJA CEMENTS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6184705,
+    "tradingsymbol": "AFIL",
+    "name": "AKME FINTRADE (INDIA)",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3861761,
+    "tradingsymbol": "SILVERBETA",
+    "name": "UTI SILVER ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1351425,
+    "tradingsymbol": "ROLEXRINGS",
+    "name": "ROLEX RINGS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2076161,
+    "tradingsymbol": "AWL",
+    "name": "AWL AGRI BUSINESS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 195717889,
+    "tradingsymbol": "LEAPIND",
+    "name": "LEAP INDIA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 596737,
+    "tradingsymbol": "JAYNECOIND",
+    "name": "JAYASWAL NECO INDUSTR",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 593665,
+    "tradingsymbol": "NCC",
+    "name": "NCC",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4464129,
+    "tradingsymbol": "OIL",
+    "name": "OIL INDIA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6957057,
+    "tradingsymbol": "NTPCGREEN",
+    "name": "NTPC GREEN ENERGY",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2605057,
+    "tradingsymbol": "SBINIFTY50",
+    "name": "SBI NIFTY 50 ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 437249,
+    "tradingsymbol": "JAYBARMARU",
+    "name": "JAY BHARAT MARUTI",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 780289,
+    "tradingsymbol": "SCI",
+    "name": "SHIPPING CORP OF INDIA LT",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1897473,
+    "tradingsymbol": "ALPHA",
+    "name": "KOTAK NIFTY ALPHA 50 ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194614529,
+    "tradingsymbol": "LGEINDIA",
+    "name": "LG ELECTRONICS INDIA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5072129,
+    "tradingsymbol": "HONASA",
+    "name": "HONASA CONSUMER - MAMAEARTH",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6280449,
+    "tradingsymbol": "OILIETF",
+    "name": "ICICI PRUDENTIAL NIFTY OIL & GAS ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6093825,
+    "tradingsymbol": "BSLGOLDETF",
+    "name": "ADITYA BIRLA SUN LIFE GOLD ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 871681,
+    "tradingsymbol": "TATACHEM",
+    "name": "TATA CHEMICALS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1719809,
+    "tradingsymbol": "SAPPHIRE",
+    "name": "SAPPHIRE FOODS INDIA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2865921,
+    "tradingsymbol": "INDIGO",
+    "name": "INTERGLOBE AVIATION",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 386049,
+    "tradingsymbol": "ASTERDM",
+    "name": "ASTER DM QUALITY CARE",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194266369,
+    "tradingsymbol": "SGFIN",
+    "name": "SG FINSERVE",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 195937793,
+    "tradingsymbol": "SHANKESH",
+    "name": "SHANKESH JEWELLERS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3738113,
+    "tradingsymbol": "WEBELSOLAR",
+    "name": "WEBSOL ENERGY SYSTEM",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194077441,
+    "tradingsymbol": "JSLL",
+    "name": "JEENA SIKHO LIFECARE",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5166593,
+    "tradingsymbol": "ASHOKA",
+    "name": "ASHOKA BUILDCON",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3394561,
+    "tradingsymbol": "KEC",
+    "name": "KEC INTL.",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 70401,
+    "tradingsymbol": "AUROPHARMA",
+    "name": "AUROBINDO PHARMA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 196097281,
+    "tradingsymbol": "GLASSWALL",
+    "name": "GLASS WALL SYSTEM (I)",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4598529,
+    "tradingsymbol": "NESTLEIND",
+    "name": "NESTLE INDIA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 7337473,
+    "tradingsymbol": "DAMCAPITAL",
+    "name": "DAM CAPITAL ADVISORS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3465729,
+    "tradingsymbol": "TECHM",
+    "name": "TECH MAHINDRA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3071745,
+    "tradingsymbol": "FCSSOFT",
+    "name": "FCS SOFTWARE SOLN.",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3817473,
+    "tradingsymbol": "KPRMILL",
+    "name": "KPR MILL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194292481,
+    "tradingsymbol": "SML100CASE",
+    "name": "ZERODHA NIFTY SMALLCAP 100 ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194885121,
+    "tradingsymbol": "ALGOQUANT",
+    "name": "ALGOQUANT FINTECH",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4676609,
+    "tradingsymbol": "AEROFLEX",
+    "name": "AEROFLEX INDUSTRIES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 195403265,
+    "tradingsymbol": "KISSHT",
+    "name": "ONEMI TECHNOLOGY SOL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 196338177,
+    "tradingsymbol": "MKJEWELS",
+    "name": "MK SONS FINE JEWELS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3721473,
+    "tradingsymbol": "DISHTV",
+    "name": "DISH TV INDIA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 382465,
+    "tradingsymbol": "RBA",
+    "name": "RESTAURANT BRAND ASIA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2061825,
+    "tradingsymbol": "KTKBANK",
+    "name": "KARNATAKA BANK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3491073,
+    "tradingsymbol": "JMFINANCIL",
+    "name": "JM FINANCIAL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2906881,
+    "tradingsymbol": "PTC",
+    "name": "PTC INDIA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3571457,
+    "tradingsymbol": "PARACABLES",
+    "name": "PARAMOUNT COMM",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1252353,
+    "tradingsymbol": "SAREGAMA",
+    "name": "SAREGAMA INDIA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194529281,
+    "tradingsymbol": "TENNIND",
+    "name": "TENNECO CLEAN AIR INDIA L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4828929,
+    "tradingsymbol": "VERTOZ",
+    "name": "VERTOZ",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3855617,
+    "tradingsymbol": "PSUBANK",
+    "name": "KOTAK NIFTY PSU BANK ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5202433,
+    "tradingsymbol": "FEDFINA",
+    "name": "FEDBANK FINANCIAL SER L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6300161,
+    "tradingsymbol": "AVANTEL",
+    "name": "AVANTEL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194226433,
+    "tradingsymbol": "GROWWNIFTY",
+    "name": "GROWW NIFTY 50 ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 897793,
+    "tradingsymbol": "MAFANG",
+    "name": "MIRAE ASSET NYSE FANG ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 193751809,
+    "tradingsymbol": "ABLBL",
+    "name": "ADITYA BIRLA LIFES BRAN L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 7762689,
+    "tradingsymbol": "ESSENTIA",
+    "name": "INTEGRA ESSENTIA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1517057,
+    "tradingsymbol": "INTELLECT",
+    "name": "INTELLECT DESIGN ARENA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2620929,
+    "tradingsymbol": "CONFIPET",
+    "name": "CONFIDENCE PETRO IND",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 195939073,
+    "tradingsymbol": "SUNSHINE",
+    "name": "SUNSHINE PICTURES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6054401,
+    "tradingsymbol": "MUTHOOTFIN",
+    "name": "MUTHOOT FINANCE",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 195320577,
+    "tradingsymbol": "WELSPLSOL",
+    "name": "WELSPUN SPECIALTY SOL L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4274177,
+    "tradingsymbol": "GHCLTEXTIL",
+    "name": "GHCL TEXTILES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 195634689,
+    "tradingsymbol": "MOMMIDCAP",
+    "name": "MIRAEAMC - MOMMIDCAP",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3520257,
+    "tradingsymbol": "NAUKRI",
+    "name": "INFO EDGE (I)",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3699201,
+    "tradingsymbol": "EMBDL",
+    "name": "EMBASSY DEVELOPMENTS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2865409,
+    "tradingsymbol": "SILVERAXIS",
+    "name": "AXIS SILVER ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5821185,
+    "tradingsymbol": "MON100",
+    "name": "MOTILAL OSWAL NASDAQ 100 ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2939649,
+    "tradingsymbol": "LT",
+    "name": "LARSEN & TOUBRO",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4647425,
+    "tradingsymbol": "HATHWAY",
+    "name": "HATHWAY CABLE & DATACOM",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1159425,
+    "tradingsymbol": "NEXT50IETF",
+    "name": "ICICI PRUDENTIAL NIFTY NEXT 50 ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1215745,
+    "tradingsymbol": "CONCOR",
+    "name": "CONTAINER CORP OF IND",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6988033,
+    "tradingsymbol": "RTNINDIA",
+    "name": "RATTANINDIA ENT",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2446849,
+    "tradingsymbol": "AKSHAR",
+    "name": "AKSHAR SPINTEX",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6616065,
+    "tradingsymbol": "HYUNDAI",
+    "name": "HYUNDAI MOTOR INDIA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4600577,
+    "tradingsymbol": "SBICARD",
+    "name": "SBI CARDS & PAY SER",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 195850241,
+    "tradingsymbol": "BLUECLOUDS",
+    "name": "BLUE CLOUD SOFTECH SOLU L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 951809,
+    "tradingsymbol": "VOLTAS",
+    "name": "VOLTAS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 628225,
+    "tradingsymbol": "CENTRUM",
+    "name": "CENTRUM CAPITAL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 196342273,
+    "tradingsymbol": "BCSSL",
+    "name": "BOMBAY COATED N SPECL S L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2029825,
+    "tradingsymbol": "ZYDUSLIFE",
+    "name": "ZYDUS LIFESCIENCES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 7565569,
+    "tradingsymbol": "NIFTYIETF",
+    "name": "ICICI PRUDENTIAL NIFTY 50 ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3460353,
+    "tradingsymbol": "EMAMILTD",
+    "name": "EMAMI",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3431425,
+    "tradingsymbol": "SUNTV",
+    "name": "SUN TV NETWORK",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1756929,
+    "tradingsymbol": "BAJAJHCARE",
+    "name": "BAJAJ HEALTHCARE",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6429185,
+    "tradingsymbol": "STYLEBAAZA",
+    "name": "BAAZAR STYLE RETAIL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4350977,
+    "tradingsymbol": "TPHQ",
+    "name": "TEAMO PRODUCTIONS HQ",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2197761,
+    "tradingsymbol": "NLCINDIA",
+    "name": "NLC INDIA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4432129,
+    "tradingsymbol": "LLOYDSME",
+    "name": "LLOYDS METALS N ENERGY L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6366721,
+    "tradingsymbol": "INVENTURE",
+    "name": "INVENTURE GRO & SEC",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 7594497,
+    "tradingsymbol": "HEXT",
+    "name": "HEXAWARE TECHNOLOGIES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 297985,
+    "tradingsymbol": "NEWGEN",
+    "name": "NEWGEN SOFTWARE TECH",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194165761,
+    "tradingsymbol": "JSWCEMENT",
+    "name": "JSW CEMENT",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6065409,
+    "tradingsymbol": "INDGN",
+    "name": "INDEGENE",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3811585,
+    "tradingsymbol": "ASIANTILES",
+    "name": "ASIAN GRANITO IND.",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6606593,
+    "tradingsymbol": "LLOYDSENT",
+    "name": "LLOYDS ENTERPRISES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6593537,
+    "tradingsymbol": "VIKASECO",
+    "name": "VIKAS ECOTECH",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5148161,
+    "tradingsymbol": "GREENPOWER",
+    "name": "ORIENT GREEN POWER CO",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2674433,
+    "tradingsymbol": "UNITDSPR",
+    "name": "UNITED SPIRITS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194048513,
+    "tradingsymbol": "SHANTIGOLD",
+    "name": "SHANTI GOLD INTERNATION L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3489537,
+    "tradingsymbol": "SKYGOLD",
+    "name": "SKY GOLD AND DIAMONDS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5225729,
+    "tradingsymbol": "IOLCP",
+    "name": "IOL CHEM AND PHARMA",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 475905,
+    "tradingsymbol": "KESORAMIND",
+    "name": "KESORAM INDUSTRIES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5171969,
+    "tradingsymbol": "URJA",
+    "name": "URJA GLOBAL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5097729,
+    "tradingsymbol": "DMART",
+    "name": "AVENUE SUPERMARTS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3826433,
+    "tradingsymbol": "MOTILALOFS",
+    "name": "MOTILAL OSWAL FIN",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 557057,
+    "tradingsymbol": "AKG",
+    "name": "AKG EXIM",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5844993,
+    "tradingsymbol": "SMALLCAP",
+    "name": "MIRAE ASSET NIFTY SMALLCAP 250 MOMENTUM QUALITY 100 ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1723649,
+    "tradingsymbol": "JINDALSTEL",
+    "name": "JINDAL STEEL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4159745,
+    "tradingsymbol": "CCAVENUE",
+    "name": "AVENUESAI",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 251137,
+    "tradingsymbol": "EPL",
+    "name": "EPL",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6392065,
+    "tradingsymbol": "WINDMACHIN",
+    "name": "WINDSOR MACHINES",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2672641,
+    "tradingsymbol": "LUPIN",
+    "name": "LUPIN",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4473601,
+    "tradingsymbol": "NV20IETF",
+    "name": "ICICI PRUDENTIAL NIFTY50 VALUE 20 ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 345089,
+    "tradingsymbol": "HEROMOTOCO",
+    "name": "HERO MOTOCORP",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3735553,
+    "tradingsymbol": "FORTIS",
+    "name": "FORTIS HEALTHCARE",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3643649,
+    "tradingsymbol": "HDFCSML250",
+    "name": "HDFC NIFTY SMALLCAP 250 ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 4632577,
+    "tradingsymbol": "JUBLFOOD",
+    "name": "JUBILANT FOODWORKS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3026177,
+    "tradingsymbol": "WELCORP",
+    "name": "WELSPUN CORP",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 196193793,
+    "tradingsymbol": "ACEVECTOR",
+    "name": "ACEVECTOR",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 195659777,
+    "tradingsymbol": "LCL",
+    "name": "LOHIA CORP",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 5420545,
+    "tradingsymbol": "CDSL",
+    "name": "CENTRAL DEPO SER (I)",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 1307649,
+    "tradingsymbol": "KPIGREEN",
+    "name": "KPI GREEN ENERGY",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194928385,
+    "tradingsymbol": "RSL",
+    "name": "RAJPUTANA STAINLESS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6164737,
+    "tradingsymbol": "TOP100CASE",
+    "name": "ZERODHA NIFTY 100 ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3288833,
+    "tradingsymbol": "KRISHANA",
+    "name": "KRISHANA PHOSCHEM",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6385665,
+    "tradingsymbol": "MODEFENCE",
+    "name": "MOTILAL OSWAL NIFTY INDIA DEFENCE ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2008065,
+    "tradingsymbol": "AUTOIETF",
+    "name": "ICICI PRUDENTIAL NIFTY AUTO ETF",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 6491649,
+    "tradingsymbol": "PGEL",
+    "name": "PG ELECTROPLAST",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 3305729,
+    "tradingsymbol": "SARVESHWAR",
+    "name": "SARVESHWAR FOODS",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 194366465,
+    "tradingsymbol": "JAINREC",
+    "name": "JAIN RESOURCE RECYCLING L",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 2763009,
+    "tradingsymbol": "SYRMA",
+    "name": "SYRMA SGS TECHNOLOGY",
+    "sector": "NSE_EQ"
+  },
+  {
+    "instrument_token": 195252481,
+    "tradingsymbol": "HALDYNGL",
+    "name": "HALDYN GLASS",
+    "sector": "NSE_EQ"
+  }
+]
